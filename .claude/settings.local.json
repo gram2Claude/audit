@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(~/.claude/skills/geo/.venv/Scripts/python.exe -m pip install --upgrade pip -q)",
+      "Bash(~/.claude/skills/geo/.venv/Scripts/python.exe -m pip install -r /tmp/geo-req.txt)",
+      "Bash(mkdir -p ~/.claude/skills/geo/.venv/bin)",
+      "Bash(ln -sf ../Scripts/python.exe ~/.claude/skills/geo/.venv/bin/python3)",
+      "Bash(ln -sf ../Scripts/python.exe ~/.claude/skills/geo/.venv/bin/python)",
+      "Read(//c/Users/Oleg/.claude/skills/geo/.venv/**)",
+      "Bash(~/.claude/skills/geo/.venv/bin/python3 *)"
+    ]
+  }
+}

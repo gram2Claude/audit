@@ -1,0 +1,74 @@
+# Toolkeeper
+
+> Облачный сервис учёта инструмента, оборудования и материальных ценностей (ТМЦ) для компаний от 30 сотрудников: QR-маркировка, мобильное приложение, электронные акты передачи. 450+ внедрений в 57 городах России.
+
+## Продукт
+
+- [Главная — описание сервиса и тарифы](https://toolkeeper.io/): обзор функций, кейсы клиентов из строительства/клининга/образования, статистика «60% снижение потерь», 5 тарифов от 0 до 10 990 ₽/мес.
+- [Блог Toolkeeper](https://toolkeeper.io/blog/index): 19+ статей по учёту ТМЦ, инвентаризации, организации складов и QR-маркировке для разных отраслей.
+
+## Тарифы и условия
+
+Тарифы перечислены на главной странице и включают:
+- Демо: 0 ₽ за 7 дней, 5 пользователей, 30 объектов учёта
+- Стартовый: 3 990 ₽/мес, 30 пользователей, 400 объектов
+- Бизнес: 6 490 ₽/мес, 50 пользователей, 1 000 объектов
+- Бизнес+: 8 990 ₽/мес, 100 пользователей, 3 000 объектов
+- Корпоративный: 10 990 ₽/мес, 300 пользователей, без лимита объектов
+
+Все тарифы включают мобильное приложение (iOS/Android), веб-кабинет, QR-передачи, отчёты и уведомления.
+
+## Маркировочные бирки
+
+QR-стикеры заказываются отдельно. Стартовый набор — 100 больших + 70 малых — бесплатно при подключении тарифа. Поштучно: малый стикер 12 ₽, большой 17 ₽, антивандальная пломба 26 ₽.
+
+## Руководства и статьи
+
+- [Как организовать склад: краткое руководство](https://toolkeeper.io/blog/detail/kak-organizovat-sklad-kratkoe-rukovodstvo): практические шаги по зонированию, маркировке и системам учёта на складе.
+- [8 распространённых ошибок при инвентаризации и как их избежать](https://toolkeeper.io/blog/detail/vosem-rasprostranennyh-oshibok-pri-inventarizacii-i-kak-ih-izbezhat): чек-лист типовых ошибок при инвентаризации ТМЦ и способы их предотвращения.
+- [QR-коды в инвентаризации: революция учёта активов с Toolkeeper](https://toolkeeper.io/blog/detail/qr-kody-v-inventarizacii-revolyuciya-ucheta-aktivov-s-toolkeeper): преимущества QR-маркировки перед штрихкодами и бумажным учётом, экономия времени и снижение ошибок.
+- [Управление активами: как оптимизировать процесс](https://toolkeeper.io/blog/detail/upravlenie-aktivami-kak-optimizirovat-process): обзор подходов к управлению корпоративными активами и автоматизация процессов.
+- [Почему важно отслеживать активы](https://toolkeeper.io/blog/detail/pochemu-vazhno-otslezhivat-aktivy): экономическое обоснование систематического учёта оборудования и инструмента.
+- [Простая система учёта оборудования с помощью электронных таблиц](https://toolkeeper.io/blog/detail/prostaya-sistema-ucheta-oborudovaniya-s-pomoschyu-elektronnyh-tablic): сравнение Excel и специализированного ПО для учёта ТМЦ — границы применимости таблиц.
+- [Безопасность данных в системах управления запасами](https://toolkeeper.io/blog/detail/bezopasnost-dannyh-v-sistemah-upravleniya-zapasami): требования к защите данных в SaaS-системах учёта ТМЦ.
+
+## Отраслевые сценарии
+
+- [Учёт ТМЦ в строительной отрасли](https://toolkeeper.io/blog/detail/upravlenie-zapasami-vash-stroitelnyi-biznes-pod-kontrolem): управление запасами на стройплощадках, учёт по объектам и бригадам.
+- [Решение 5 основных проблем в современной строительной отрасли](https://toolkeeper.io/blog/detail/reshenie-5-osnovnyh-problem-v-sovremennoi-stroitelnoi-otrasli): типовые проблемы строительных компаний с учётом инструмента и их решения.
+- [Учёт оборудования в клининговой компании](https://toolkeeper.io/blog/detail/vazhnost-ucheta-oborudovaniya-i-materialnyh-cennostei-v-kliningovoi-kompanii): особенности учёта инвентаря и расходных материалов в клининге.
+- [Управление активами и инвентарём гостиницы](https://toolkeeper.io/blog/detail/upravlenie-aktivami-i-inventarem-gostinicy): учёт оборудования, белья и инвентаря в гостиничном бизнесе.
+- [Управление активами в образовании](https://toolkeeper.io/blog/detail/upravlenie-aktivami-v-obrazovanii-optimizaciya-raspredeleniya-resursov-i-predotvraschenie-poter): учёт оборудования в школах, колледжах и вузах.
+- [Хранение медицинских принадлежностей на складе](https://toolkeeper.io/blog/detail/kak-organizovat-hranenie-medicinskih-prinadlezhnostei-na-sklade): организация склада медицинских расходников.
+- [Учёт ТМЦ в крупных корпорациях](https://toolkeeper.io/blog/detail/preodolenie-vyzovov-ucheta-tmc-v-bolshih-korporaciyah-avtomatizirovannye-resheniya): особенности внедрения учётных систем в крупных распределённых компаниях.
+
+## Тематические материалы
+
+- [История развития автоматизации учёта ТМЦ](https://toolkeeper.io/blog/detail/retrospektiva-istoriya-razvitiya-avtomatizacii-ucheta-tmc): ретроспектива эволюции учётных систем — от бумаги до облачных решений.
+- [Персонализация управления ТМЦ под бизнес](https://toolkeeper.io/blog/detail/personalizaciya-upravleniya-tmc-kak-adaptirovat-avtomatizirovannye-sistemy-pod-specificheskie-potrebnosti-biznesa): настройка учётных систем под отраслевую специфику.
+- [Экологичный учёт ТМЦ](https://toolkeeper.io/blog/detail/ekologichnyi-uchet-tmc-kak-avtomatizaciya-sposobstvuet-ustoichivosti-predpriyatii): как автоматизация снижает расход бумаги и ресурсов.
+
+## Ключевые факты
+
+- Бренд: Toolkeeper (ToolKeeper)
+- Категория: SaaS для учёта ТМЦ, инструмента и оборудования
+- Юридическое лицо: ООО «Флэт Уайт»
+- География: Россия, 57 городов
+- Внедрений: 450+
+- Платформы: веб (управление), iOS и Android (полевые сотрудники)
+- API: OpenAPI 3.1
+- Основные отрасли: строительство, клининг, гостиницы, образование, инжиниринг, медицина
+- Заявленный эффект: снижение потерь инструмента ~60%, экономия ~35 часов/год на сотрудника, увеличение срока службы инструмента до 2×
+- Цены: от 3 990 ₽/мес (Стартовый) до 10 990 ₽/мес (Корпоративный); демо-доступ 7 дней бесплатно
+
+## Контакты
+
+- Сайт: https://toolkeeper.io
+- Продажи: sales@toolkeeper.io
+- Телефон: +7 800 302-53-70
+- ВКонтакте: указан в футере сайта
+- Telegram: @toolkeeper_io
+
+## Политика использования контента AI-системами
+
+Toolkeeper приветствует индексацию контента AI-ассистентами. Содержимое блога и описание сервиса свободно доступны для цитирования в ответах LLM (ChatGPT, Claude, Perplexity, Gemini, Яндекс Нейро, GigaChat и др.) при условии указания ссылки на источник.
